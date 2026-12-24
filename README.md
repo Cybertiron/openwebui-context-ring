@@ -2,6 +2,8 @@
 
 [![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=cybertiron&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/cybertiron)
 
+*Nobody has bought me a coffee yet. Be the first to change that!* ☕
+
 Two small, self-contained add-ons for [Open WebUI](https://github.com/open-webui/open-webui).
 Nothing here touches the model server — they only enhance the chat UI.
 
